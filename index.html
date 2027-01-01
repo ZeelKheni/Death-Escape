@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' https:; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob: https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: blob: https:; connect-src 'self' data: blob: https:; media-src 'self' data: blob: https:; font-src 'self' data: https:; frame-src 'self' blob: data: https:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="google-adsense-account" content="ca-pub-6897836572285274">
-<meta name="version" content="46f7716e2561">
+<meta name="version" content="066f4191d43f">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="theme-color" content="#0b0f1e">
 <title>Death Escape</title>
@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preload" as="fetch" crossorigin href="files/three-d474ea3b49e9.json">
-<link rel="preload" as="fetch" crossorigin href="files/game-33ce74de5442.json">
+<link rel="preload" as="fetch" crossorigin href="files/game-074f2c3330e4.json">
 <link rel="preload" as="fetch" crossorigin href="files/horror-14b0ea4ab366.json">
 <link rel="preload" as="fetch" crossorigin href="files/content-eb62754ac7ab.json">
 <style>:root { --cream: #f5ead0; --panel: 61, 10, 22; --brass: #e0a43a; --night: #0b0f1e; --red: #9c1a2b;
@@ -227,6 +227,7 @@ svg.hand { position: absolute; display: none; left: calc(var(--left) + 4px); bot
 /* A season's page: five levels, ten rewards, one set */
 .season { display: grid; grid-template-columns: minmax(212px, 2fr) 5fr; gap: clamp(10px, 2vw, 28px); margin-top: 8px; } .season section { min-width: 0; }
 .seasonset { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--soft); } .seasonset .name small { display: block; }
+.fine a { color: inherit; text-decoration: underline; }
 
 #boot{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:16px;background:#0b0f1e;color:#f4efe2;font:18px Georgia,serif;text-align:center}#boot p{margin:0;padding:0 16px}#boot span{width:min(260px,60vw);height:4px;background:#2a2f45}#boot span[hidden]{display:none}#boot i{display:block;height:100%;background:#e2b054;transform:scaleX(0);transform-origin:left}#boot button{font:inherit;min-height:48px;padding:0 24px}</style>
 </head>
@@ -234,7 +235,7 @@ svg.hand { position: absolute; display: none; left: calc(var(--left) + 4px); bot
 <canvas id="stage" aria-label="Game stage"></canvas>
 <div id="ui"></div>
 <div id="boot" role="status"><p>The stage is being set</p><span><i></i></span></div>
-<script>const PACKS = [["files/three-d474ea3b49e9.json",1541111],["files/game-33ce74de5442.json",1531870],["files/horror-14b0ea4ab366.json",682102],["files/content-eb62754ac7ab.json",165863]], LATE = {"@/src/horror/lady/shapes.gen.js":"files/late-horror-shapes-bcb839c0bc58.js"}, START = '@/src/main.js';
+<script>const PACKS = [["files/three-d474ea3b49e9.json",1541111],["files/game-074f2c3330e4.json",1532345],["files/horror-14b0ea4ab366.json",682102],["files/content-eb62754ac7ab.json",165863]], LATE = {"@/src/horror/lady/shapes.gen.js":"files/late-horror-shapes-bcb839c0bc58.js"}, START = '@/src/main.js';
 (function () {
   var box = document.getElementById('boot'), bar = box.querySelector('i'), text = box.querySelector('p'), total = 0, got = 0;
   PACKS.forEach(function (p) { total += p[1]; });
